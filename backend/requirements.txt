@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+openai
+tavily-python
+pandas
+openpyxl
+python-multipart
+httpx
